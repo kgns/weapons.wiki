@@ -1,4 +1,5 @@
-## DESCRIPTION
+**DESCRIPTION**
+
 This plugin allows you to:
 - Use any knife that is available inside CS:GO environment;
 - Apply any skin that is available inside CS:GO environment; ***(Including new cases skins)***
