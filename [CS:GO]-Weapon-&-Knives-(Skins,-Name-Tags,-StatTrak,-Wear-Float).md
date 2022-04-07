@@ -1,5 +1,3 @@
-# [CS:GO] Weapon & Knives (Skins, Name Tags, StatTrak, Wear Float)
-
 ## DESCRIPTION
 This plugin allows you to:
 - Use any knife that is available inside CS:GO environment;
