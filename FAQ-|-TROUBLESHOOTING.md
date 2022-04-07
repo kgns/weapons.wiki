@@ -2,6 +2,6 @@
 
 There is a small **`java`** utility I coded to create config files when new skins arrive or for different languages: https://github.com/kaganus/CSGOItemParserForWeaponsPlugin
 
-### - **I'm getting the following error `"FollowCSGOServerGuidelines" option enabled`**
+### **I'm getting the following error `"FollowCSGOServerGuidelines" option enabled`**
 
 Locate the file **`core.cfg`** in the folder **`csgo/addons/sourcemod/configs`** and change **`"FollowCSGOServerGuidelines" "yes"`** to **`"FollowCSGOServerGuidelines" "no "`**.
