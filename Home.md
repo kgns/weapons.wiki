@@ -13,7 +13,7 @@ This plugin allows you to:
 
 **AlliedModders:** https://forums.alliedmods.net/showthread.php?t=298770
 
-### FAQ | Troubleshooting
+## FAQ | Troubleshooting
 
 ### **Is there a way for me to update the skins list myself when new skins are released and even for my language?**
 
