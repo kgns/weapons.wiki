@@ -1,6 +1,6 @@
 **CS:GO Custom Weapon Options _(Skins, NameTag, StatTrak, Wear/Float, Knives)_**
 
-### Description
+## Description
 
 This plugin allows you to:
 - Use any knife that is available inside CS:GO environment;
